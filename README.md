@@ -23,7 +23,6 @@
 ## 🌐 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/manav-thakkar-b0261a283/
-- Portfolio: https://portfolio-website (replace with your deployed URL)
 - GitHub: https://github.com/ManavThakkar
 - Email: your-email@example.com
 
