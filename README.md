@@ -3,22 +3,20 @@
 
 ## 🚀 About Me
 
-🎓 Final Year B.Tech in Artificial Intelligence & Machine Learning @ CHARUSAT
+🎓 Completed B.Tech in Artificial Intelligence & Machine Learning @ CHARUSAT
 
 💡 Passionate about AI, Computer Vision, Deep Learning and Full Stack Development.
 
 🔭 Currently building AI applications using YOLO, OpenCV, TensorFlow, PyTorch and LLMs.
 
-🌱 Learning MLOps, Cloud and scalable AI deployment.
-
-💼 Open to Internship and Full-time AI/ML opportunities.
+🌱 Learning MLOps, DL and scalable AI deployment.
 
 ---
 
 ## 🌐 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/manav-thakkar-b0261a283/
-- GitHub: https://github.com/ManavThakkar
+- GitHub: https://github.com/ManavvT
 - Email: manavt2005@gmail.com
 
 ---
@@ -39,7 +37,7 @@
 
 **Tools**
 
-`Git` `GitHub` `VS Code` `Jupyter Notebook`
+`Git` `GitHub` `VS Code` `Jupyter Notebook` 
 
 ---
 
@@ -60,8 +58,6 @@ Generate presentation slides and short videos using Gemini.
 ---
 
 ## 📊 GitHub Stats
-
-Replace `YOUR_USERNAME` below with your GitHub username.
 
 ```md
 ![Stats](https://github-readme-stats.vercel.app/api?username=ManavvT&show_icons=true&theme=tokyonight)
