@@ -24,7 +24,7 @@
 
 - LinkedIn: https://www.linkedin.com/in/manav-thakkar-b0261a283/
 - GitHub: https://github.com/ManavThakkar
-- Email: your-email@example.com
+- Email: manavt2005@gmail.com
 
 ---
 
@@ -69,11 +69,11 @@ Generate presentation slides and short videos using Gemini.
 Replace `YOUR_USERNAME` below with your GitHub username.
 
 ```md
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![Stats](https://github-readme-stats.vercel.app/api?username=ManavvT&show_icons=true&theme=tokyonight)
 
-![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
+![Streak](https://streak-stats.demolab.com?user=ManavvT&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ManavvT&layout=compact&theme=tokyonight)
 ```
 
 ---
